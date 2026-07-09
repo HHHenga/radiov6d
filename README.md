@@ -1,6 +1,3 @@
-## Code
-The code will be available after acceptance of the paper.
-
 ## Dataset Preparation
 
 ### REAL275 (referred to as NOCS)
